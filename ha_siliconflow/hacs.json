@@ -1,0 +1,6 @@
+{
+  "name": "SiliconFlow Assist",
+  "content_in_root": false,
+  "render_readme": false,
+  "domains": ["siliconflow_assist"]
+}

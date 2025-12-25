@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SiliconFlow Assist",
+        "description": "Configure SiliconFlow Assist",
+        "data": {
+          "api_key": "API Key",
+          "base_url": "Base URL",
+          "chat_model": "Chat model",
+          "stt_model": "STT model",
+          "tts_model": "TTS model",
+          "tts_voice": "TTS voice (optional)",
+          "tts_format": "TTS format"
+        }
+      }
+    }
+  }
+}

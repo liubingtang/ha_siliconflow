@@ -1,0 +1,11 @@
+{
+  "domain": "siliconflow_assist",
+  "name": "SiliconFlow Assist",
+  "version": "0.1.0",
+  "config_flow": true,
+  "integration_type": "service",
+  "documentation": "https://github.com/yourname/ha_siliconflow",
+  "issue_tracker": "https://github.com/yourname/ha_siliconflow/issues",
+  "codeowners": [],
+  "iot_class": "cloud_polling"
+}

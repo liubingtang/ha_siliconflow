@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "硅基流动语音助手",
+        "description": "配置硅基流动 STT/TTS/对话模型",
+        "data": {
+          "api_key": "API 密钥",
+          "base_url": "接口地址",
+          "chat_model": "对话模型",
+          "stt_model": "语音转文字模型",
+          "tts_model": "文字转语音模型",
+          "tts_voice": "音色（可选）",
+          "tts_format": "音频格式"
+        }
+      }
+    }
+  }
+}
